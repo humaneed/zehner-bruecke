@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#4A7C91">
+  <title>Zehner-Brücke – Kidsneed</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--s-1:8px;--s-2:16px;--s-3:24px;--s-4:32px;--radius-sm:12px;--radius-md:16px;--radius-lg:24px;--radius-xl:28px;--bg-canvas:#F5F0E8;--bg-card:#FFFFFF;--bg-muted:#EDE8DC;--ink-primary:#2D2A26;--ink-secondary:#6B665C;--accent:#4A7C91;--accent-light:rgba(74,124,145,.12);--accent-dark:#3A6275;--color-success:#7BA08A;--color-success-bg:rgba(123,160,138,.15);--color-error:#C4726C;--color-error-bg:rgba(196,114,108,.15);--text-2xl:24px;--text-xl:20px;--text-lg:18px;--text-md:16px;--text-sm:14px;--text-xs:12px;--motion-fast:150ms;--app-max-w:560px;--font:'Nunito',system-ui,sans-serif}*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:var(--bg-canvas);color:var(--ink-primary);font-family:var(--font);font-weight:600;display:flex;align-items:center;justify-content:center;overflow:hidden}.app-frame{width:100%;height:100%;background:var(--bg-card);display:flex;flex-direction:column;overflow:hidden;position:relative}@media(min-width:520px){body{padding:var(--s-3)}.app-frame{max-width:var(--app-max-w);height:94dvh;max-height:920px;border:3px solid var(--ink-primary);border-radius:var(--radius-lg)}}header{height:72px;padding:0 var(--s-3);display:flex;align-items:center;justify-content:space-between;border-bottom:3px solid var(--ink-primary)}.brand-title{font-size:var(--text-xl);font-weight:900}.brand-subtitle{font-size:var(--text-xs);font-weight:900;text-transform:uppercase;letter-spacing:.10em;color:var(--ink-secondary)}.pill{min-height:48px;padding:10px 12px;border-radius:var(--radius-sm);border:2px solid var(--ink-primary);background:var(--bg-muted);display:flex;align-items:center;gap:6px}.pill .val{font-weight:900;font-size:var(--text-sm)}.viewport{flex:1;overflow-y:auto;padding:var(--s-3);background:radial-gradient(1200px 340px at 50% 0%,rgba(74,124,145,.08),transparent 60%),var(--bg-card)}.card{border:3px solid var(--ink-primary);border-radius:var(--radius-lg);margin-bottom:var(--s-3)}.card-section{padding:var(--s-3)}.card-section+.card-section{border-top:3px solid var(--ink-primary)}.task-area{background:var(--bg-muted);border:3px solid var(--ink-primary);border-radius:var(--radius-md);padding:var(--s-3)}.task-text{font-size:clamp(1.8rem,8vw,2.5rem);font-weight:900;text-align:center;margin-bottom:var(--s-2)}.bridge-visual{display:flex;justify-content:center;align-items:flex-end;gap:var(--s-1);margin:var(--s-3) 0;flex-wrap:wrap}.bridge-box{width:50px;height:50px;border:3px solid var(--ink-primary);border-radius:var(--radius-sm);display:flex;align-items:center;justify-content:center;font-size:var(--text-lg);font-weight:900;background:var(--bg-card)}.bridge-box.ten{background:var(--accent);color:white;border-color:var(--accent-dark)}.bridge-arrow{font-size:var(--text-md);color:var(--ink-secondary)}.bridge-step{font-size:var(--text-xs);color:var(--ink-secondary);text-align:center}.answers{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s-2);margin-top:var(--s-3)}.answer-btn{padding:var(--s-3);border:3px solid var(--ink-primary);border-radius:var(--radius-md);background:var(--bg-card);font-family:var(--font);font-size:1.5rem;font-weight:900;cursor:pointer;min-height:64px}.answer-btn:hover{background:var(--accent-light)}.answer-btn.correct{background:var(--color-success);border-color:var(--color-success);color:white}.answer-btn.incorrect{background:var(--color-error);border-color:var(--color-error);color:white}.feedback{margin-top:var(--s-3);padding:var(--s-2);border-radius:var(--radius-sm);border:2px solid var(--ink-primary);background:var(--bg-muted);font-weight:900;font-size:var(--text-sm);color:var(--ink-secondary);display:flex;align-items:center;gap:10px}.feedback.success{background:var(--color-success-bg);border-color:var(--color-success);color:#2D5A3A}.feedback.error{background:var(--color-error-bg);border-color:var(--color-error);color:#6B3A32}.btn{min-height:52px;padding:14px 18px;border-radius:var(--radius-sm);border:2px solid var(--ink-primary);background:var(--bg-card);color:var(--ink-secondary);font-family:var(--font);font-weight:900;font-size:var(--text-md);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}.btn.primary{background:var(--accent);color:white;border-color:var(--accent-dark)}.actions{display:flex;gap:var(--s-2);margin-top:var(--s-3)}.actions .btn{flex:1}footer{padding:var(--s-2) var(--s-3);padding-bottom:max(var(--s-2),env(safe-area-inset-bottom));border-top:3px solid var(--ink-primary);display:flex;gap:var(--s-2)}footer .btn{flex:1}.overlay{position:absolute;inset:0;background:rgba(0,0,0,.26);display:none;align-items:flex-end;justify-content:center;padding:var(--s-3);z-index:100}.overlay.open{display:flex}.sheet{width:100%;max-width:560px;max-height:85vh;overflow-y:auto;border:3px solid var(--ink-primary);border-radius:var(--radius-xl);background:var(--bg-card);padding:var(--s-3)}.sheet h2{margin:0 0 var(--s-2);font-size:var(--text-xl);font-weight:900;text-align:center}.sheet-actions{display:flex;gap:var(--s-2);margin-top:var(--s-3)}.sheet-actions .btn{flex:1}.toggle-row{display:flex;justify-content:space-between;align-items:center;padding:var(--s-2) 0}.toggle-label{font-weight:900;font-size:var(--text-sm)}.toggle{width:52px;height:32px;background:var(--bg-canvas);border:2px solid var(--ink-primary);border-radius:16px;position:relative;cursor:pointer}.toggle::after{content:'';position:absolute;width:24px;height:24px;background:var(--bg-card);border:2px solid var(--ink-primary);border-radius:12px;top:2px;left:2px;transition:left var(--motion-fast)}.toggle.on{background:var(--color-success);border-color:var(--color-success)}.toggle.on::after{left:22px;border-color:var(--color-success)}
+  </style>
+</head>
+<body>
+  <div class="app-frame">
+    <header>
+      <div><div class="brand-title">🌉 Zehner-Brücke</div><div class="brand-subtitle">Kidsneed Mathe</div></div>
+      <div class="pill"><span>✓</span><span class="val" id="score">0</span>/<span class="val" id="total">0</span></div>
+    </header>
+    <main class="viewport">
+      <div class="card">
+        <section class="card-section">
+          <div class="task-area">
+            <div class="task-text" id="task">7 + 5 = ?</div>
+            <div class="bridge-visual" id="bridge"></div>
+          </div>
+          <div class="answers" id="answers"></div>
+          <div class="feedback" id="feedback"><span>🌉</span><span>Nutze die Zehner-Brücke!</span></div>
+        </section>
+        <section class="card-section">
+          <div class="toggle-row"><span class="toggle-label">Brücke anzeigen</span><div class="toggle on" id="toggle-bridge"></div></div>
+          <div class="actions"><button class="btn" id="help-btn">💡 Hilfe</button><button class="btn primary" id="next-btn">Nächste Aufgabe</button></div>
+        </section>
+      </div>
+    </main>
+    <footer><a class="btn" href="https://humaneed.github.io/kidsneed/">← Hub</a><button class="btn" id="stats-btn">📊 Statistik</button></footer>
+    <div class="overlay" id="modal-help"><div class="sheet"><h2>💡 Zehner-Brücke</h2><p style="color:var(--ink-secondary);font-size:var(--text-sm)"><strong>So funktioniert's:</strong><br>1. Zerlege die zweite Zahl<br>2. Fülle erst bis 10 auf<br>3. Addiere den Rest<br><br>Beispiel: 7 + 5<br>→ 7 + 3 = 10<br>→ 10 + 2 = 12</p><div class="sheet-actions"><button class="btn primary" id="close-help">Verstanden!</button></div></div></div>
+    <div class="overlay" id="modal-stats"><div class="sheet"><h2>📊 Statistik</h2><div id="stats-content"></div><div class="sheet-actions"><button class="btn primary" id="close-stats">Schließen</button></div></div></div>
+  </div>
+<script>
+(()=>{'use strict';const $=id=>document.getElementById(id);
+const state={score:0,total:0,currentTask:null,answered:false,showBridge:true};
+const rand=(min,max)=>Math.floor(Math.random()*(max-min+1))+min;
+const shuffle=arr=>arr.slice().sort(()=>Math.random()-0.5);
+const saveState=()=>{try{localStorage.setItem('kidsneed_zehner',JSON.stringify({score:state.score,total:state.total,showBridge:state.showBridge}))}catch{}};
+const loadState=()=>{try{const s=JSON.parse(localStorage.getItem('kidsneed_zehner'));if(s){Object.assign(state,s);$('toggle-bridge').classList.toggle('on',state.showBridge)}}catch{}};
+const audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+const playBeep=(freq,dur)=>{if(audioCtx.state==='suspended')audioCtx.resume();const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.connect(gain);gain.connect(audioCtx.destination);osc.frequency.value=freq;gain.gain.setValueAtTime(0.3,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(0.01,audioCtx.currentTime+dur);osc.start();osc.stop(audioCtx.currentTime+dur)};
+const updateStats=()=>{$('score').textContent=state.score;$('total').textContent=state.total};
+const showFeedback=(text,type='')=>{const fb=$('feedback');fb.className='feedback'+(type?' '+type:'');fb.innerHTML=`<span>${type==='success'?'✅':type==='error'?'❌':'🌉'}</span><span>${text}</span>`};
+const generateTask=()=>{const a=rand(5,9);const b=rand(3,9-a+5);const answer=a+b;const toTen=10-a;const rest=b-toTen;return{a,b,answer,toTen,rest}};
+const drawBridge=(task)=>{if(!state.showBridge){$('bridge').innerHTML='';return}$('bridge').innerHTML=`<div style="text-align:center"><div class="bridge-box">${task.a}</div><div class="bridge-step">Start</div></div><div class="bridge-arrow">+${task.toTen}→</div><div style="text-align:center"><div class="bridge-box ten">10</div><div class="bridge-step">Zehner</div></div><div class="bridge-arrow">+${task.rest}→</div><div style="text-align:center"><div class="bridge-box">${task.answer}</div><div class="bridge-step">Ergebnis</div></div>`};
+const newTask=()=>{state.currentTask=generateTask();state.answered=false;$('task').textContent=`${state.currentTask.a} + ${state.currentTask.b} = ?`;drawBridge(state.currentTask);const opts=[state.currentTask.answer];while(opts.length<4){const w=state.currentTask.answer+rand(-5,5);if(w>0&&!opts.includes(w))opts.push(w)}$('answers').innerHTML=shuffle(opts).map(o=>`<button class="answer-btn" data-val="${o}">${o}</button>`).join('');showFeedback('Nutze die Zehner-Brücke!')};
+const checkAnswer=(selected)=>{if(state.answered)return;state.answered=true;state.total++;const correct=state.currentTask.answer;const isCorrect=+selected===correct;if(isCorrect){state.score++;showFeedback(`Richtig! ${state.currentTask.a} + ${state.currentTask.b} = ${correct}`,'success');playBeep(523,0.12);setTimeout(()=>playBeep(659,0.15),100)}else{showFeedback(`Fast! ${state.currentTask.a} + ${state.currentTask.toTen} = 10, dann +${state.currentTask.rest} = ${correct}`,'error');playBeep(294,0.2)}document.querySelectorAll('.answer-btn').forEach(btn=>{if(+btn.dataset.val===correct)btn.classList.add('correct');else if(btn.dataset.val===selected&&!isCorrect)btn.classList.add('incorrect');btn.disabled=true});updateStats();saveState()};
+$('answers').onclick=e=>{const btn=e.target.closest('.answer-btn');if(btn)checkAnswer(btn.dataset.val)};
+$('next-btn').onclick=newTask;
+$('toggle-bridge').onclick=()=>{state.showBridge=!state.showBridge;$('toggle-bridge').classList.toggle('on',state.showBridge);drawBridge(state.currentTask);saveState()};
+$('help-btn').onclick=()=>$('modal-help').classList.add('open');
+$('close-help').onclick=()=>$('modal-help').classList.remove('open');
+$('stats-btn').onclick=()=>{const acc=state.total>0?Math.round((state.score/state.total)*100):0;$('stats-content').innerHTML=`<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s-2)"><div style="background:var(--bg-muted);border:2px solid var(--ink-primary);border-radius:var(--radius-md);padding:var(--s-2);text-align:center"><div style="font-size:var(--text-2xl);font-weight:900;color:var(--accent)">${state.total}</div><div style="font-size:var(--text-xs);font-weight:900;color:var(--ink-secondary)">AUFGABEN</div></div><div style="background:var(--bg-muted);border:2px solid var(--ink-primary);border-radius:var(--radius-md);padding:var(--s-2);text-align:center"><div style="font-size:var(--text-2xl);font-weight:900;color:var(--accent)">${acc}%</div><div style="font-size:var(--text-xs);font-weight:900;color:var(--ink-secondary)">RICHTIG</div></div></div>`;$('modal-stats').classList.add('open')};
+$('close-stats').onclick=()=>$('modal-stats').classList.remove('open');
+document.querySelectorAll('.overlay').forEach(ov=>{ov.onclick=e=>{if(e.target===ov)ov.classList.remove('open')}});
+document.onkeydown=e=>{if(e.key==='Escape')document.querySelectorAll('.overlay').forEach(o=>o.classList.remove('open'));if(e.key==='Enter'){e.preventDefault();newTask()}if('1234'.includes(e.key)){const btn=$('answers').querySelectorAll('.answer-btn')[+e.key-1];if(btn)btn.click()}};
+loadState();updateStats();newTask();console.log('✅ Zehner-Brücke geladen.')})();
+</script>
+</body>
+</html>
